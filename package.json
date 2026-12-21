@@ -2,6 +2,9 @@
   "name": "ai-werewolf",
   "private": true,
   "version": "0.1.0",
+  "engines": {
+    "node": ">=24"
+  },
   "description": "AI 狼人杀网页版 — 全 AI 自动对局 · 观战版",
   "scripts": {
     "setup": "npm --prefix server install && npm --prefix web install",
